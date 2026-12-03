@@ -24,8 +24,6 @@ See projekt on loodud GitHubi töövoo ja versioonihalduse harjutamiseks.
 
 
 
-
-
 \## Piirangud
 
 Projekt on mõeldud ainult õppe-eesmärgil kasutamiseks ega sisalda päris rakenduse koodi.
