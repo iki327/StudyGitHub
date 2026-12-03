@@ -16,7 +16,7 @@ See projekt on loodud GitHubi töövoo ja versioonihalduse harjutamiseks.
 
 \## Kasutamine
 
-1\. Ava projekti kaust või veebileht.
+1\. Ava fail README.md ja tutvu projekti ülesehitusega.
 
 2\. Tutvu failide struktuuri ja juhendiga.
 
